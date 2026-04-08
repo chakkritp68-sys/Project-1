@@ -1,4 +1,4 @@
-package com.example.project2;
+package com.example.project_1;
 
 import android.os.Bundle;
 import android.util.Log;
